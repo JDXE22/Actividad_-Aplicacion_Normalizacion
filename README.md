@@ -111,15 +111,12 @@ erDiagram
 
 ```text
 universidad-db-normalizacion/
-├── diagramas/
-│   └── diagrama_er_universidad.png    # Diagrama UML Entidad-Relación exportado
-├── sql/
-│   ├── 01_crear_bd.sql                # Script DDL para la creación de universidad_db
-│   └── 02_crear_tablas.sql            # Script DDL con las 5 tablas normalizadas y restricciones FK
+├──/normalizacion_db_universidad.sql
+|__Diagrama.png
 └── README.md                          # Documentación del proceso de normalización
 ```
 
-- **`diagramas/`**: Contiene el diagrama UML Entidad-Relación generado a partir del modelo normalizado (ingeniería directa/inversa).
+- **`diagrama/`**: Contiene el diagrama UML Entidad-Relación generado a partir del modelo normalizado (ingeniería directa/inversa).
 - **`sql/`**: Contiene los scripts DDL separados y ordenados secuencialmente para crear la base de datos y sus tablas respetando la integridad referencial.
 - **`README.md`**: Documentación técnica del problema inicial, análisis paso a paso de 1FN a 4FN y guía de uso del repositorio.
 
